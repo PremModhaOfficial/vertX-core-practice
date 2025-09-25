@@ -16,9 +16,10 @@ public class MainVerticle extends AbstractVerticle
   @Override
   public void start(Promise<Void> startPromise)
   {
-    vertx.createHttpServer().requestHandler(request -> request.response()
-                                                              .putHeader("content-type", "text/plain")
-                                                              .end("<h1>prem</h1>")).listen(8080, "localhost")
-    ;
+    vertx.createHttpServer()
+         .requestHandler(request -> request.response()
+                                           .putHeader("content-type", "text/plain")
+                                           .end("<h1>prem</h1>"))
+         .listen(8080, "localhost");
   }
 }

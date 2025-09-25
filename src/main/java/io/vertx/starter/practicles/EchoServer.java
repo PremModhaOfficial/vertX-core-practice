@@ -77,24 +77,15 @@ public class EchoServer
         .onFailure(Throwable::printStackTrace)
         ;
 
-      client.onComplete((result, failure) -> {
-        if (failure != null)
-        {
-          failure.printStackTrace();
-        }
-        if (result != null)
-        {
-          System.out.println("Connected to server");
-          vertx.setPeriodic(3_000, l -> result.write(Buffer.buffer("Hi @%s".formatted(System.nanoTime()))));
+      client.onSuccess(socket -> {
+        System.out.println("Connected to server");
+        vertx.setPeriodic(3_000, l -> socket.write(Buffer.buffer("Hi @%s".formatted(System.nanoTime()))));
 
-          result.handler(buffer -> {
-            System.out.println("Client Received: " + buffer);
-          });
+        socket.handler(buffer -> System.out.println("Client Received: " + buffer));
 
-
-          startPromise.complete();
-        }
+        startPromise.complete();
       });
+
     }
   }
 }
