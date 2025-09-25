@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "/home/prem-modha/projects/Motadata/verts/rest/logs/.a934d3246bb771aaceb47cc27fb2c5df0a9ff0bd-audit.json",
+    "files": [
+        {
+            "date": 1758711574260,
+            "name": "/home/prem-modha/projects/Motadata/verts/rest/logs/mcp-puppeteer-2025-09-24.log",
+            "hash": "b12ce66bb765afe2e603e22f7e8ba2b7d58bd45375bfed5b3df06943d141cc6a"
+        }
+    ],
+    "hashType": "sha256"
+}

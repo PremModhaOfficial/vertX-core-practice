@@ -1,0 +1,37 @@
+
+* Progress
+** Networking
+- TCP Servers and Clients: Creation, Configuration, Scaling, and SSL/TLS
+- HTTP Servers and Clients: Handling Requests, Responses, WebSockets, and HTTP/2
+- Datagram Sockets (UDP): Sending, Receiving, and Multicast
+- DNS Client: Asynchronous DNS Resolution
+
+** Advanced Topics and Configuration
+- File System API: Asynchronous File Operations
+- Streams and Flow Control: Managing Back-Pressure with ReadStream and WriteStream
+- Virtual Threads: Writing Synchronous-Style Code
+- System Configuration: Logging, Native Transports, and Caching
+
+** Modules and Extensions Overview
+*** Web, Databases, Messaging, and Microservices Modules
+
+* Revision
+** Asynchronous Programming with Futures
+- Understanding Futures and Promises
+- Composition and Coordination of Multiple Futures
+- Interoperability with Java's CompletionStage
+
+** The Verticle Model
+- Writing and Deploying Verticles
+- Verticle Types: Standard, Worker, and Virtual Thread
+- Configuration, Context, and Timers
+
+** The Event Bus
+- Core Concepts: Addressing, Handlers, and Messaging Patterns
+- Using the Event Bus API
+- Clustering and Configuration
+
+** Data Handling
+- Working with JSON Objects and Arrays
+- Using Buffers for Binary Data
+- Parsing with Record and JSON Parsers
