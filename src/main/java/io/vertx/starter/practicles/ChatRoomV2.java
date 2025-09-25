@@ -12,6 +12,7 @@ import io.vertx.core.buffer.Buffer;
 import io.vertx.core.net.NetSocket;
 import io.vertx.core.net.SocketAddress;
 
+
 public class ChatRoomV2
 {
   private static final SocketAddress ADDR = SocketAddress.inetSocketAddress(new InetSocketAddress("localhost",
@@ -20,6 +21,7 @@ public class ChatRoomV2
 
   public static void main(String[] args)
   {
+
     var vertx = Vertx.vertx();
     var server_deployment = vertx.deployVerticle(ChatRoomV2.Server.class.getName());
     var client_deployment = vertx.deployVerticle(ChatRoomV2.Client.class.getName(),
