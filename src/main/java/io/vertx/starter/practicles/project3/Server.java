@@ -7,11 +7,14 @@ import java.util.Set;
 import io.vertx.core.Future;
 import io.vertx.core.VerticleBase;
 import io.vertx.core.eventbus.EventBus;
+import io.vertx.core.eventbus.Message;
+import io.vertx.core.file.FileSystem;
 import io.vertx.core.net.NetSocket;
 
 public class Server extends VerticleBase
 {
   private static final Set<NetSocket> clients = new HashSet<>();
+  private static FileSystem fs;
 
 
   @Override
@@ -43,12 +46,29 @@ public class Server extends VerticleBase
     });
 
     return server.listen(Const.ADDRESS);
+
   }
 
 
   private void setupFileWorkers(EventBus eb)
   {
-    eb.consumer("client_req")
+    eb.consumer(Const.CLIENT_REQUESTED_FILE, message -> findFilePath(message));
+  }
+
+
+  private Object findFilePath(Message<Object> message)
+  {
+    var file_name = message.body().toString();
+    System.out.println("Server.findFilePath()");
+    System.out.println("file_name = " + file_name);
+
+    // find file
+    fs = vertx.fileSystem();
+    var file = fs.createFile(file_name);
+
+    fs.exists(file_name);
+
+    return file_name;
   }
 
 

@@ -9,6 +9,16 @@
             "date": 1758711574260,
             "name": "/home/prem-modha/projects/Motadata/verts/rest/logs/mcp-puppeteer-2025-09-24.log",
             "hash": "b12ce66bb765afe2e603e22f7e8ba2b7d58bd45375bfed5b3df06943d141cc6a"
+        },
+        {
+            "date": 1758805941082,
+            "name": "/home/prem-modha/projects/Motadata/verts/rest/logs/mcp-puppeteer-2025-09-25.log",
+            "hash": "8c868a5d851165a17cbc2bd384e5b8b2856f119f6a1591688945ec2f2c1bc783"
+        },
+        {
+            "date": 1758870095066,
+            "name": "/home/prem-modha/projects/Motadata/verts/rest/logs/mcp-puppeteer-2025-09-26.log",
+            "hash": "eb3d1df14c6d32e5cad76bf815264ec3cf386090f0f929d961b3ba1befeca808"
         }
     ],
     "hashType": "sha256"

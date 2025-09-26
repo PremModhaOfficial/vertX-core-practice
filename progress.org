@@ -1,0 +1,42 @@
+* Progress Report
+
+** Mini Project 1: Basic TCP Echo Server
+*** Goal
+Learn NetServer and NetSocket APIs. Build TCP server that echoes client data and handles multiple connections.
+
+*** Implementation Details
+- *EchoServer.java*: Simplified client connection with onSuccess callback, streamlined socket handlers for echoing data.
+
+*** Files in the Project
+- src/main/java/io/vertx/starter/practicles/EchoServer.java
+
+------------------
+
+** Mini Project 2: Multi-client Chat Room (Text-based)
+*** Goal
+Practice event-driven broadcasting. Maintain connected sockets, broadcast messages, add connection notifications.
+
+*** Implementation Details
+- *ChatRoom.java*: Server verticle manages connections and broadcasts; ClientsManager deploys client verticles that send periodic messages.
+- *ChatRoomV2.java*: Improved chat room with Server/Client verticles; server broadcasts with sender ID, handles disconnections.
+
+*** Files in the Project
+- src/main/java/io/vertx/starter/practicles/ChatRoom.java
+- src/main/java/io/vertx/starter/practicles/ChatRoomV2.java
+
+------------------
+
+** Mini Project 3: Simple File Server (Custom Protocol)
+*** Goal
+Learn streaming and async file I/O. Client requests filename, server streams file asynchronously, handles errors.
+
+*** Implementation Details
+- *Const.java*: Defined server address and event bus key for file requests.
+- *Server.java*: File server verticle accepts connections, uses event bus for file retrieval, manages clients.
+
+*** Files in the Project
+- src/main/java/io/vertx/starter/practicles/project3/Const.java
+- src/main/java/io/vertx/starter/practicles/project3/Server.java
+
+** GitHub Link
+https://github.com/PremModhaOfficial/vertX-core-practice

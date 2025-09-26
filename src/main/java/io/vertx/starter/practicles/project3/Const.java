@@ -5,7 +5,7 @@ import java.net.InetSocketAddress;
 
 import io.vertx.core.net.SocketAddress;
 
-public class Const
+class Const
 {
 
   public static final SocketAddress ADDRESS = SocketAddress.inetSocketAddress(new InetSocketAddress("localhost", 9090));
