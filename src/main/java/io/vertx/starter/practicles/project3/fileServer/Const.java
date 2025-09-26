@@ -1,15 +1,19 @@
 
 package io.vertx.starter.practicles.project3.fileServer;
 
-import java.net.InetSocketAddress;
-
-import io.vertx.core.net.SocketAddress;
-
 class Const
 {
 
-  public static final SocketAddress SERVER_ADDR = SocketAddress.inetSocketAddress(new InetSocketAddress("localhost",
-                                                                                                        9090));
+  private static final int PORT = 9090;
+  public static final String SERVER_ADDR = "tcp://*:" + PORT;
+  public static final String CLIENT_ADDR = "tcp://localhost:" + PORT;
 
+
+}
+
+enum Event
+{
+  FILE_REQUESTED,
+  FILE_RETURNED;
 }
 

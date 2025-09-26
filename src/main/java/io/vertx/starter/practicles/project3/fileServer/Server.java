@@ -17,7 +17,7 @@ public class Server extends VerticleBase
                       .connectHandler(this::configureNetSocket);
 
 
-    return server.listen(SERVER_ADDR);
+    return server.listen();
   }
 
 
@@ -38,7 +38,9 @@ public class Server extends VerticleBase
     // handler for communication ECHO for now
     socket.handler(buffer -> {
       System.out.println(socketAddress + " :: " + buffer.toString());
-    });
+    }) ;
+
+    socket.exceptionHandler(Throwable::printStackTrace);
 
   }
 
@@ -46,7 +48,6 @@ public class Server extends VerticleBase
   public static void main(String[] args)
   {
     var vertx = Vertx.vertx();
-
     vertx.deployVerticle(new Server());
   }
 
